@@ -43,7 +43,7 @@ export default function Nav() {
             letterSpacing: "0.1em",
           }}
         >
-          // rachel feldman
+          {"// rachel feldman"}
         </a>
 
         {/* Desktop nav */}

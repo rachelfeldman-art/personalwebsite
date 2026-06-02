@@ -19,7 +19,7 @@ export default function Footer() {
           letterSpacing: "0.08em",
         }}
       >
-        // 2026 · Rachel Feldman
+        {"// 2026 · Rachel Feldman"}
       </span>
       <span
         style={{

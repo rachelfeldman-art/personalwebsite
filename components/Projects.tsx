@@ -71,7 +71,7 @@ export default function Projects() {
             marginBottom: "12px",
           }}
         >
-          // 01
+          {"// 01"}
         </div>
         <h2
           style={{

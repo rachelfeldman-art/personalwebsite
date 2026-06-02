@@ -51,7 +51,7 @@ export default function Hero() {
           pointerEvents: "none",
         }}
       >
-        //
+        {"//"}
       </div>
 
       <div id="hero-inner" style={{ display: "flex", alignItems: "center", gap: "60px" }}>

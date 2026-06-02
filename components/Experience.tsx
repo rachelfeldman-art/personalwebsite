@@ -19,7 +19,7 @@ export default function Experience() {
             marginBottom: "12px",
           }}
         >
-          // 02
+          {"// 02"}
         </div>
         <h2
           style={{
