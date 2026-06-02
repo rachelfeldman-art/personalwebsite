@@ -30,7 +30,7 @@ export default function Hero() {
         display: "flex",
         flexDirection: "column",
         justifyContent: "center",
-        padding: "0 60px 0 60px",
+        padding: "100px 60px 0 60px",
         position: "relative",
         overflow: "hidden",
       }}
@@ -54,14 +54,16 @@ export default function Hero() {
         //
       </div>
 
-      <div style={{ maxWidth: "600px" }}>
+      <div id="hero-inner" style={{ display: "flex", alignItems: "center", gap: "60px" }}>
+      <div style={{ maxWidth: "600px", flex: "0 0 auto" }}>
         {/* Tag line */}
         <div
           style={{
             ...fadeUp(300),
             fontFamily: "'DM Mono', monospace",
             fontSize: "var(--text-xs)",
-            color: "var(--text-secondary)",
+            color: "var(--text-primary)",
+            fontWeight: 500,
             letterSpacing: "0.15em",
             textTransform: "lowercase",
             marginBottom: "24px",
@@ -92,8 +94,8 @@ export default function Hero() {
             ...fadeUp(700),
             fontFamily: "'Jost', sans-serif",
             fontSize: "var(--text-lg)",
-            color: "var(--text-secondary)",
-            fontWeight: 300,
+            color: "var(--text-primary)",
+            fontWeight: 400,
             lineHeight: 1.65,
             maxWidth: "480px",
             marginBottom: "48px",
@@ -156,6 +158,32 @@ export default function Hero() {
         </div>
       </div>
 
+      {/* Hero image */}
+      <div
+        id="hero-image"
+        style={{
+          ...fadeUp(600),
+          flex: "1 1 auto",
+          display: "flex",
+          justifyContent: "flex-end",
+          alignItems: "center",
+        }}
+      >
+        <img
+          src="/speaking.jpg"
+          alt="Rachel presenting on stage"
+          style={{
+            width: "100%",
+            maxWidth: "520px",
+            height: "580px",
+            objectFit: "cover",
+            objectPosition: "center top",
+            borderRadius: "4px",
+          }}
+        />
+      </div>
+      </div>
+
       {/* Scroll indicator */}
       <div
         style={{
@@ -175,7 +203,9 @@ export default function Hero() {
 
       <style>{`
         @media (max-width: 768px) {
-          #hero { padding: 120px 24px 80px !important; }
+          #hero { padding: 100px 24px 80px !important; }
+          #hero-inner { flex-direction: column !important; }
+          #hero-image { display: none !important; }
         }
       `}</style>
     </section>
